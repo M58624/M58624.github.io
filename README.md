@@ -1,6 +1,6 @@
-# Antigravity CLI Jet — Personal GitHub Pages Site
+# Antigravity — Personal GitHub Pages Site
 
-Minimalist static GitHub Pages site (`https://<username>.github.io/`) providing the application homepage, privacy policy, and terms of service for the personal **Antigravity CLI Jet** (`antigravity-cli-jet`) Google OAuth project.
+Minimalist static GitHub Pages site (`https://<username>.github.io/`) providing the application homepage, privacy policy, and terms of service for the personal **Antigravity** (`antigravity`) Google project.
 
 ## Files
 
@@ -17,7 +17,7 @@ Minimalist static GitHub Pages site (`https://<username>.github.io/`) providing 
    cd ~/projects/workspace/github-pages
    git init -b main
    git add .
-   git commit -m "feat: add minimalist GitHub Pages site for Antigravity CLI Jet"
+   git commit -m "feat: add minimalist GitHub Pages site"
    git remote add origin https://github.com/<your-github-username>/<your-github-username>.github.io.git
    git push -u origin main
    ```
@@ -29,14 +29,6 @@ Minimalist static GitHub Pages site (`https://<username>.github.io/`) providing 
    - `https://<your-github-username>.github.io/privacy.html`
    - `https://<your-github-username>.github.io/terms.html`
 
-## Switching `antigravity-cli-jet` to Published (In Production)
+## Published (In Production)
 
-1. Open Google Cloud Console → select **`antigravity-cli-jet`** → **Google Auth Platform → Branding**:
-   - **App name:** `Antigravity CLI Jet`
-   - **Application home page:** `https://<your-github-username>.github.io/`
-   - **Application privacy policy link:** `https://<your-github-username>.github.io/privacy.html`
-   - **Application terms of service link:** `https://<your-github-username>.github.io/terms.html`
-   - **Authorized domains:** `<your-github-username>.github.io`
-   - Click **Save**.
-2. Go to **Google Auth Platform → Audience** → click **Publish App** → confirm.
-   - Because this is strictly for personal use, you do **not** need to submit for Google's public app verification (the first time you re-authorize, click **Advanced → Go to Antigravity CLI Jet (unsafe)** once; refresh tokens will no longer expire every 7 days).
+
